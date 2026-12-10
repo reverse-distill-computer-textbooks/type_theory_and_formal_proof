@@ -1,0 +1,107 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Untyped lambda calculus",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Simply typed lambda calculus",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Second order typed lambda calculus",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Types dependent on types",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Types dependent on terms",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · The Calculus of Constructions",
+    "part": "Lambda calculi"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · The encoding of logical notions in λC",
+    "part": "Logic and definitions"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Definitions",
+    "part": "Logic and definitions"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Extension of λC with definitions",
+    "part": "Logic and definitions"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Rules and properties of λD",
+    "part": "Logic and definitions"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Flag-style natural deduction in λD",
+    "part": "Logic and definitions"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Mathematics in λD: a first attempt",
+    "part": "Formal mathematics"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Sets and subsets",
+    "part": "Formal mathematics"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Numbers and arithmetic in λD",
+    "part": "Formal mathematics"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · An elaborated example",
+    "part": "Formal mathematics"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Further perspectives",
+    "part": "Formal mathematics"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A · Logic in λD",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B · Arithmetical axioms, definitions and lemmas",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "Appendix C · Two complete example proofs in λD",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-d.md",
+    "title": "Appendix D · Derivation rules for λD",
+    "part": "Appendices"
+  }
+]
